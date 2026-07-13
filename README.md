@@ -1,1 +1,0 @@
-# Biotecnolog-a-practica-
